@@ -29,6 +29,7 @@
                 <a href="#hero" class="nav-link">Accueil</a>
                 <a href="#about" class="nav-link">À propos</a>
                 <a href="#work" class="nav-link">Projets</a>
+                <a href="#creations" class="nav-link">Créations</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
             <button class="theme-toggle" aria-label="Toggle theme">
@@ -57,17 +58,17 @@
                 </div>
 
                 <h1 class="hero-title">
-                    <span class="reveal-text">Gaspard</span>
-                    <span class="reveal-text">de Boishebert</span>
+                    <span class="gradient-text">Gaspard de Boishebert</span>
                 </h1>
-                <p class="hero-subtitle reveal-on-scroll" style="margin-left: auto; margin-right: auto;">Étudiant à
-                    Eugenia School - AI Applied to Business<br>Pilote de Drone & Passionné de Tech</p>
+                <p class="hero-subtitle reveal-on-scroll" style="margin-left: auto; margin-right: auto;">
+                    <span id="typewriter-text" class="typewriter-cursor"></span>
+                </p>
                 <div class="hero-actions reveal-on-scroll" style="justify-content: center; flex-wrap: wrap; gap: 1rem;">
-                    <a href="#work" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#work" class="btn btn-primary magnetic-btn">Voir mes projets</a>
                     <a href="https://www.linkedin.com/in/gaspard-de-boishebert-1a4579283" target="_blank"
-                        class="btn btn-outline">LinkedIn</a>
-                    <a href="mailto:gdeboishebert@eugeniaschool.com" class="btn btn-outline">Gmail</a>
-                    <a href="#contact" class="btn btn-outline">Me contacter</a>
+                        class="btn btn-outline magnetic-btn">LinkedIn</a>
+                    <a href="mailto:gdeboishebert@eugeniaschool.com" class="btn btn-outline magnetic-btn">Gmail</a>
+                    <a href="#contact" class="btn btn-outline magnetic-btn">Me contacter</a>
                 </div>
             </div>
             <div class="hero-background"></div>
@@ -96,11 +97,24 @@
                         </div>
 
                         <p class="lead">Étudiant curieux et entrepreneur dans l'âme.</p>
-                        <p>Passionné par l'alliance entre le business et l'intelligence artificielle, je me forme
-                            actuellement pour maîtriser les enjeux technologiques de demain.</p>
-                        <br>
-                        <p>En parallèle, j'ai développé une rigueur unique grâce à mon parcours de <strong>Pilote de
-                                drone indépendant</strong> pendant plus de 3 ans.</p>
+                        <div class="about-content">
+                            <div class="about-text">
+                                <p>
+                                    Bonjour, je m'appelle Gaspard, j'ai 18 ans et je suis un passionné de technologie et
+                                    d'entrepreneuriat.
+                                </p>
+                                <p>
+                                    Fasciné par l'Intelligence Artificielle, j'aime explorer comment elle permet
+                                    d'optimiser les processus et d'économiser un temps précieux pour rendre chaque tâche
+                                    plus efficace. Mon esprit entrepreneurial m'a déjà poussé à lancer plusieurs
+                                    projets, et j'ai pour ambition de créer ma propre entreprise à l'avenir.
+                                </p>
+                                <p>
+                                    En dehors du monde numérique, je cultive une grande passion pour la nature et le
+                                    pilotage de drones, alliant ainsi technologie et évasion.
+                                </p>
+                            </div>
+                        </div>
                     </div>
                     <div class="about-stats reveal-on-scroll">
                         <div class="stat-item">
@@ -115,6 +129,128 @@
                 </div>
             </div>
         </section>
+
+        <!-- Tools Carousel Section -->
+        <section id="tools" class="section tools" style="padding: 4rem 0; overflow: hidden;">
+            <div class="container">
+                <div class="section-header reveal-on-scroll" style="margin-bottom: 3rem;">
+                    <h2 class="section-title">Ma Stack Technique</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="tools-carousel-wrapper reveal-on-scroll">
+                    <!-- Duplicated content for infinite scroll effect (2 sets of tools) -->
+                    <div class="tools-track">
+                        <!-- Set 1 -->
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/googlegemini/white" alt="Gemini" class="tool-icon">
+                            <span>Gemini</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/make/white" alt="Make" class="tool-icon">
+                            <span>Make</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🌪️</span>
+                            <span>Mistral</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/googlesheets/white" alt="Google Sheets"
+                                class="tool-icon">
+                            <span>Google Sheets</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🍌</span>
+                            <span>Nano Banana</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/postgresql/white" alt="SQL" class="tool-icon">
+                            <span>SQL</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" class="tool-icon">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🚀</span>
+                            <span>Antigravity</span>
+                        </div>
+
+                        <!-- Set 2 (Duplicate) -->
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/googlegemini/white" alt="Gemini" class="tool-icon">
+                            <span>Gemini</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/make/white" alt="Make" class="tool-icon">
+                            <span>Make</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🌪️</span>
+                            <span>Mistral</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/googlesheets/white" alt="Google Sheets"
+                                class="tool-icon">
+                            <span>Google Sheets</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🍌</span>
+                            <span>Nano Banana</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/postgresql/white" alt="SQL" class="tool-icon">
+                            <span>SQL</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" class="tool-icon">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🚀</span>
+                            <span>Antigravity</span>
+                        </div>
+
+                        <!-- Set 3 (Duplicate) -->
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/googlegemini/white" alt="Gemini" class="tool-icon">
+                            <span>Gemini</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/make/white" alt="Make" class="tool-icon">
+                            <span>Make</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🌪️</span>
+                            <span>Mistral</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/googlesheets/white" alt="Google Sheets"
+                                class="tool-icon">
+                            <span>Google Sheets</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🍌</span>
+                            <span>Nano Banana</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/postgresql/white" alt="SQL" class="tool-icon">
+                            <span>SQL</span>
+                        </div>
+                        <div class="tool-card">
+                            <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" class="tool-icon">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tool-card">
+                            <span class="tool-emoji">🚀</span>
+                            <span>Antigravity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
 
         <!-- Work Section -->
         <section id="work" class="section work">
@@ -258,6 +394,34 @@
                     </article>
 
 
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Creations Section -->
+        <section id="creations" class="section creations">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">Créations Personnelles</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/drone_banner.jpg" alt="Drone Events Website"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Drone Events</h3>
+                            <p class="text-muted">Site Vitrine • Next.js</p>
+                            <p>Site web professionnel pour une activité de prestation de drone (Mariage, Immobilier,
+                                Inspection). Design immersif et galerie photo.</p>
+                            <a href="https://drone-events.vercel.app" target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir le site en ligne →
+                            </a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>

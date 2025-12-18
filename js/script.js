@@ -62,3 +62,38 @@ if (themeToggleBtn) {
     });
 }
 
+
+// Tech Animations
+
+// 1. Typewriter Effect
+const typeWriterElement = document.getElementById('typewriter-text');
+const textToType = "Étudiant à Eugenia School - AI Applied to Business | Pilote de Drone & Passionné de Tech";
+let typeIndex = 0;
+
+function typeWriter() {
+    if (typeIndex < textToType.length) {
+        typeWriterElement.innerHTML += textToType.charAt(typeIndex);
+        typeIndex++;
+        setTimeout(typeWriter, 50); // Speed of typing
+    }
+}
+
+// Start typing when page loads
+window.addEventListener('load', typeWriter);
+
+// 2. Magnetic Buttons
+const magneticBtns = document.querySelectorAll('.magnetic-btn');
+
+magneticBtns.forEach(btn => {
+    btn.addEventListener('mousemove', (e) => {
+        const position = btn.getBoundingClientRect();
+        const x = e.clientX - position.left - position.width / 2;
+        const y = e.clientY - position.top - position.height / 2;
+
+        btn.style.transform = `translate(${x * 0.3}px, ${y * 0.3}px)`;
+    });
+
+    btn.addEventListener('mouseleave', () => {
+        btn.style.transform = 'translate(0px, 0px)';
+    });
+});
