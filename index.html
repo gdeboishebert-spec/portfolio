@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaspard de Boishebert | Portfolio</title>
+    <meta name="description"
+        content="Portfolio de Gaspard de Boishebert - Étudiant en IA appliquée au business & Pilote de drone">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">PORTFOLIO.</a>
+            <nav class="nav">
+                <a href="#hero" class="nav-link">Accueil</a>
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#work" class="nav-link">Projets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5" />
+                    <path
+                        d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <!-- Hero Section -->
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content"
+                style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                <div class="hero-avatar-wrapper reveal-on-scroll" style="margin-bottom: 2rem;">
+                    <div class="avatar-glow" style="position: relative;">
+                        <img src="img/profile.jpg" alt="Gaspard de Boishebert" class="hero-avatar"
+                            style="width: 180px; height: 180px; object-fit: cover; object-position: 70% 25%; border-radius: 50%; border: 4px solid rgba(255,255,255,0.1); box-shadow: 0 0 30px rgba(108, 92, 231, 0.3);">
+                    </div>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="reveal-text">Gaspard</span>
+                    <span class="reveal-text">de Boishebert</span>
+                </h1>
+                <p class="hero-subtitle reveal-on-scroll" style="margin-left: auto; margin-right: auto;">Étudiant à
+                    Eugenia School - AI Applied to Business<br>Pilote de Drone & Passionné de Tech</p>
+                <div class="hero-actions reveal-on-scroll" style="justify-content: center; flex-wrap: wrap; gap: 1rem;">
+                    <a href="#work" class="btn btn-primary">Voir mes projets</a>
+                    <a href="https://www.linkedin.com/in/gaspard-de-boishebert-1a4579283" target="_blank"
+                        class="btn btn-outline">LinkedIn</a>
+                    <a href="mailto:gdeboishebert@eugeniaschool.com" class="btn btn-outline">Gmail</a>
+                    <a href="#contact" class="btn btn-outline">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-background"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">À propos</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text reveal-on-scroll">
+                        <div class="education-highlight"
+                            style="display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem; background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="img/eugenia_logo.jpg" alt="Eugenia School Logo"
+                                style="width: 80px; height: 80px; object-fit: contain; background: white; border-radius: 50%; padding: 5px;">
+                            <div>
+                                <h3 style="font-size: 1.3rem; color: var(--primary-color); margin-bottom: 0.25rem;">
+                                    Étudiant à Eugenia School</h3>
+                                <p style="font-size: 1rem; color: var(--text-color);">Bachelor AI Applied to Business
+                                    <span style="opacity: 0.7;">(1ère année)</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <p class="lead">Étudiant curieux et entrepreneur dans l'âme.</p>
+                        <p>Passionné par l'alliance entre le business et l'intelligence artificielle, je me forme
+                            actuellement pour maîtriser les enjeux technologiques de demain.</p>
+                        <br>
+                        <p>En parallèle, j'ai développé une rigueur unique grâce à mon parcours de <strong>Pilote de
+                                drone indépendant</strong> pendant plus de 3 ans.</p>
+                    </div>
+                    <div class="about-stats reveal-on-scroll">
+                        <div class="stat-item">
+                            <span class="stat-number">Bachelor 1</span>
+                            <span class="stat-label">IA & Business</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Ans d'expérience Drone</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="section work">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">Parcours & Expériences</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- 1. PlayConnect (Most recent) -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/playconnect.png" alt="PlayConnect App"
+                                style="width: 100%; height: 100%; object-fit: cover; object-position: 20% center; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>PlayConnect</h3>
+                            <p class="text-muted">App Mobile • Réseau Social</p>
+                            <p>Application sociale dédiée aux sportifs. Permet de trouver des partenaires, organiser des
+                                matchs et rejoindre une communauté active. "Rencontrez. Jouez. Gagnez."</p>
+                            <a href="https://www.canva.com/design/DAG57Bufm6k/H9crz21f3u585ANYzg4b0A/view?utm_content=DAG57Bufm6k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h3660618877"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. Beïtea -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/bubble_tea.png" alt="Bubble Tea Marketing"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Beïtea</h3>
+                            <p class="text-muted">Growth Hacking • Marketing</p>
+                            <p>Stratégie d'acquisition et de croissance pour une marque de Bubble Tea parisienne.
+                                Optimisation de la présence digitale et campagnes ciblées.</p>
+                            <a href="https://www.canva.com/design/DAG5tvEoqWE/yyaNRloAcJKRcI_k9dpO8w/view?utm_content=DAG5tvEoqWE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h04d0ce2adc"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 3. Gestion Concession -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/sql_car.png" alt="SQL Database Project"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Gestion Concession</h3>
+                            <p class="text-muted">SQL • Base de Données</p>
+                            <p>Conception et gestion d'une base de données complète pour une concession automobile.
+                                Modélisation des stocks, clients et ventes.</p>
+                            <a href="https://www.canva.com/design/DAG5EXlbrJs/hPDgTNzO3GIgAg_ksE6EuA/view?utm_content=DAG5EXlbrJs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h04bd1084c6"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 4. Eulexis -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/eulexis.png" alt="Eulexis App"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Eulexis</h3>
+                            <p class="text-muted">IA Générative • Sport</p>
+                            <p>Application de sport innovante utilisant l'intelligence artificielle générative pour
+                                créer des programmes d'entraînement ultra-personnalisés.</p>
+                            <a href="https://www.canva.com/design/DAG55Sv4CNw/7Jx6u1qdAAeY8HMYDe4akw/view?utm_content=DAG55Sv4CNw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7a81c6af44"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 5. Pitch Arcanum -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/pitch_luxury.jpg" alt="Arcanum Luxury"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Pitch Arcanum</h3>
+                            <p class="text-muted">Art Oratoire • Vente</p>
+                            <p>Challenge de vente : pitcher un produit aléatoire (ici, un mouchoir de luxe) et
+                                convaincre un auditoire. Création d'un univers de marque "Arcanum".</p>
+                            <a href="https://www.canva.com/design/DAG54RSpMv8/itm78V20PAAzgRWZS6oQBw/view?utm_content=DAG54RSpMv8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1dd1d80b11"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 6. Data Analyse -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/data_analysis.png" alt="Google Sheets Data Analysis"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Data Analyse</h3>
+                            <p class="text-muted">Google Sheets • Sécurité Routière</p>
+                            <p>Analyse approfondie de données d'accidents de la route. Création de dashboards
+                                interactifs et visualisation des KPIs critiques.</p>
+                            <a href="https://www.canva.com/design/DAG2UpX8l-Y/WfeSOvv3DiUJ-hlerWRvaA/view?utm_content=DAG2UpX8l-Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h32f42f2bad"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 7. Sézane -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-image-wrapper">
+                            <img src="img/sezane.png" alt="Sézane Extension"
+                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Sézane</h3>
+                            <p class="text-muted">Extension de Marque • Seconde Main</p>
+                            <p>Développement d'une extension pour la célèbre marque Sézane, intégrant un service de
+                                revente et de valorisation de seconde main.</p>
+                            <a href="https://www.canva.com/design/DAG0ijFiwpE/-svEqx-9wP6fiJPk8duleQ/view?utm_content=DAG0ijFiwpE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h17c36afd37"
+                                target="_blank"
+                                style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
+                                Voir la présentation →
+                            </a>
+                        </div>
+                    </article>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-title">Contact</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-wrapper reveal-on-scroll">
+                    <p class="contact-text">Discutons de vos projets.</p>
+                    <a href="mailto:gdeboishebert@eugeniaschool.com" class="email-link">Me contacter</a>
+                    <div class="social-links" style="margin-top: 2rem;">
+                        <a href="https://www.linkedin.com/in/gaspard-de-boishebert-1a4579283" target="_blank"
+                            style="color: var(--text-color); font-size: 1.2rem; border-bottom: 1px solid transparent; transition: all 0.3s; padding-bottom: 2px;">
+                            Retrouvez-moi sur LinkedIn &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Portfolio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
