@@ -26,12 +26,20 @@
         <div class="container">
             <a href="#" class="logo">PORTFOLIO.</a>
             <nav class="nav">
-                <a href="#hero" class="nav-link">Accueil</a>
-                <a href="#about" class="nav-link">À propos</a>
-                <a href="#work" class="nav-link">Projets</a>
-                <a href="#creations" class="nav-link">Créations</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#hero" class="nav-link" data-i18n="nav.home">Accueil</a>
+                <a href="#about" class="nav-link" data-i18n="nav.about">À propos</a>
+                <a href="#work" class="nav-link" data-i18n="nav.work">Projets</a>
+                <a href="#creations" class="nav-link" data-i18n="nav.creations">Créations</a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
             </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="fr" aria-label="Français">
+                    <span class="flag">🇫🇷</span>
+                </button>
+                <button class="lang-btn" data-lang="en" aria-label="English">
+                    <span class="flag">🇬🇧</span>
+                </button>
+            </div>
             <button class="theme-toggle" aria-label="Toggle theme">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -64,11 +72,12 @@
                     <span id="typewriter-text" class="typewriter-cursor"></span>
                 </p>
                 <div class="hero-actions reveal-on-scroll" style="justify-content: center; flex-wrap: wrap; gap: 1rem;">
-                    <a href="#work" class="btn btn-primary magnetic-btn">Voir mes projets</a>
+                    <a href="#work" class="btn btn-primary magnetic-btn" data-i18n="hero.btn.work">Voir mes projets</a>
                     <a href="https://www.linkedin.com/in/gaspard-de-boishebert-1a4579283" target="_blank"
                         class="btn btn-outline magnetic-btn">LinkedIn</a>
                     <a href="mailto:gdeboishebert@eugeniaschool.com" class="btn btn-outline magnetic-btn">Gmail</a>
-                    <a href="#contact" class="btn btn-outline magnetic-btn">Me contacter</a>
+                    <a href="#contact" class="btn btn-outline magnetic-btn" data-i18n="hero.btn.contact">Me
+                        contacter</a>
                 </div>
             </div>
             <div class="hero-background"></div>
@@ -78,7 +87,7 @@
         <section id="about" class="section about">
             <div class="container">
                 <div class="section-header reveal-on-scroll">
-                    <h2 class="section-title">À propos</h2>
+                    <h2 class="section-title" data-i18n="about.title">À propos</h2>
                     <div class="section-line"></div>
                 </div>
                 <div class="about-grid">
@@ -88,28 +97,29 @@
                             <img src="img/eugenia_logo.jpg" alt="Eugenia School Logo"
                                 style="width: 80px; height: 80px; object-fit: contain; background: white; border-radius: 50%; padding: 5px;">
                             <div>
-                                <h3 style="font-size: 1.3rem; color: var(--primary-color); margin-bottom: 0.25rem;">
+                                <h3 style="font-size: 1.3rem; color: var(--primary-color); margin-bottom: 0.25rem;"
+                                    data-i18n="about.school_title">
                                     Étudiant à Eugenia School</h3>
                                 <p style="font-size: 1rem; color: var(--text-color);">Bachelor AI Applied to Business
-                                    <span style="opacity: 0.7;">(1ère année)</span>
+                                    <span style="opacity: 0.7;" data-i18n="about.school_year">(1ère année)</span>
                                 </p>
                             </div>
                         </div>
 
-                        <p class="lead">Étudiant curieux et entrepreneur dans l'âme.</p>
+                        <p class="lead" data-i18n="about.lead">Étudiant curieux et entrepreneur dans l'âme.</p>
                         <div class="about-content">
                             <div class="about-text">
-                                <p>
+                                <p data-i18n="about.p1">
                                     Bonjour, je m'appelle Gaspard, j'ai 18 ans et je suis un passionné de technologie et
                                     d'entrepreneuriat.
                                 </p>
-                                <p>
+                                <p data-i18n="about.p2">
                                     Fasciné par l'Intelligence Artificielle, j'aime explorer comment elle permet
                                     d'optimiser les processus et d'économiser un temps précieux pour rendre chaque tâche
                                     plus efficace. Mon esprit entrepreneurial m'a déjà poussé à lancer plusieurs
                                     projets, et j'ai pour ambition de créer ma propre entreprise à l'avenir.
                                 </p>
-                                <p>
+                                <p data-i18n="about.p3">
                                     En dehors du monde numérique, je cultive une grande passion pour la nature et le
                                     pilotage de drones, alliant ainsi technologie et évasion.
                                 </p>
@@ -119,11 +129,11 @@
                     <div class="about-stats reveal-on-scroll">
                         <div class="stat-item">
                             <span class="stat-number">Bachelor 1</span>
-                            <span class="stat-label">IA & Business</span>
+                            <span class="stat-label" data-i18n="about.stats.bachelor">IA & Business</span>
                         </div>
                         <div class="stat-item">
                             <span class="stat-number">3+</span>
-                            <span class="stat-label">Ans d'expérience Drone</span>
+                            <span class="stat-label" data-i18n="about.stats.drone">Ans d'expérience Drone</span>
                         </div>
                     </div>
                 </div>
@@ -134,7 +144,7 @@
         <section id="tools" class="section tools" style="padding: 4rem 0; overflow: hidden;">
             <div class="container">
                 <div class="section-header reveal-on-scroll" style="margin-bottom: 3rem;">
-                    <h2 class="section-title">Ma Stack Technique</h2>
+                    <h2 class="section-title" data-i18n="tools.title">Ma Stack Technique</h2>
                     <div class="section-line"></div>
                 </div>
 
@@ -256,7 +266,7 @@
         <section id="work" class="section work">
             <div class="container">
                 <div class="section-header reveal-on-scroll">
-                    <h2 class="section-title">Parcours & Expériences</h2>
+                    <h2 class="section-title" data-i18n="work.title">Parcours & Expériences</h2>
                     <div class="section-line"></div>
                 </div>
                 <div class="projects-grid">
@@ -268,13 +278,14 @@
                         </div>
                         <div class="project-info">
                             <h3>PlayConnect</h3>
-                            <p class="text-muted">App Mobile • Réseau Social</p>
-                            <p>Application sociale dédiée aux sportifs. Permet de trouver des partenaires, organiser des
+                            <p class="text-muted" data-i18n="project.playconnect.tags">App Mobile • Réseau Social</p>
+                            <p data-i18n="project.playconnect.desc">Application sociale dédiée aux sportifs. Permet de
+                                trouver des partenaires, organiser des
                                 matchs et rejoindre une communauté active. "Rencontrez. Jouez. Gagnez."</p>
                             <a href="https://www.canva.com/design/DAG57Bufm6k/H9crz21f3u585ANYzg4b0A/view?utm_content=DAG57Bufm6k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h3660618877"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -287,13 +298,14 @@
                         </div>
                         <div class="project-info">
                             <h3>Beïtea</h3>
-                            <p class="text-muted">Growth Hacking • Marketing</p>
-                            <p>Stratégie d'acquisition et de croissance pour une marque de Bubble Tea parisienne.
+                            <p class="text-muted" data-i18n="project.beitea.tags">Growth Hacking • Marketing</p>
+                            <p data-i18n="project.beitea.desc">Stratégie d'acquisition et de croissance pour une marque
+                                de Bubble Tea parisienne.
                                 Optimisation de la présence digitale et campagnes ciblées.</p>
                             <a href="https://www.canva.com/design/DAG5tvEoqWE/yyaNRloAcJKRcI_k9dpO8w/view?utm_content=DAG5tvEoqWE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h04d0ce2adc"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -306,13 +318,14 @@
                         </div>
                         <div class="project-info">
                             <h3>Gestion Concession</h3>
-                            <p class="text-muted">SQL • Base de Données</p>
-                            <p>Conception et gestion d'une base de données complète pour une concession automobile.
+                            <p class="text-muted" data-i18n="project.concession.tags">SQL • Base de Données</p>
+                            <p data-i18n="project.concession.desc">Conception et gestion d'une base de données complète
+                                pour une concession automobile.
                                 Modélisation des stocks, clients et ventes.</p>
                             <a href="https://www.canva.com/design/DAG5EXlbrJs/hPDgTNzO3GIgAg_ksE6EuA/view?utm_content=DAG5EXlbrJs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h04bd1084c6"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -325,13 +338,14 @@
                         </div>
                         <div class="project-info">
                             <h3>Eulexis</h3>
-                            <p class="text-muted">IA Générative • Sport</p>
-                            <p>Application de sport innovante utilisant l'intelligence artificielle générative pour
+                            <p class="text-muted" data-i18n="project.eulexis.tags">IA Générative • Sport</p>
+                            <p data-i18n="project.eulexis.desc">Application de sport innovante utilisant l'intelligence
+                                artificielle générative pour
                                 créer des programmes d'entraînement ultra-personnalisés.</p>
                             <a href="https://www.canva.com/design/DAG55Sv4CNw/7Jx6u1qdAAeY8HMYDe4akw/view?utm_content=DAG55Sv4CNw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7a81c6af44"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -344,13 +358,14 @@
                         </div>
                         <div class="project-info">
                             <h3>Pitch Arcanum</h3>
-                            <p class="text-muted">Art Oratoire • Vente</p>
-                            <p>Challenge de vente : pitcher un produit aléatoire (ici, un mouchoir de luxe) et
+                            <p class="text-muted" data-i18n="project.pitch.tags">Art Oratoire • Vente</p>
+                            <p data-i18n="project.pitch.desc">Challenge de vente : pitcher un produit aléatoire (ici, un
+                                mouchoir de luxe) et
                                 convaincre un auditoire. Création d'un univers de marque "Arcanum".</p>
                             <a href="https://www.canva.com/design/DAG54RSpMv8/itm78V20PAAzgRWZS6oQBw/view?utm_content=DAG54RSpMv8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1dd1d80b11"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -363,13 +378,14 @@
                         </div>
                         <div class="project-info">
                             <h3>Data Analyse</h3>
-                            <p class="text-muted">Google Sheets • Sécurité Routière</p>
-                            <p>Analyse approfondie de données d'accidents de la route. Création de dashboards
+                            <p class="text-muted" data-i18n="project.data.tags">Google Sheets • Sécurité Routière</p>
+                            <p data-i18n="project.data.desc">Analyse approfondie de données d'accidents de la route.
+                                Création de dashboards
                                 interactifs et visualisation des KPIs critiques.</p>
                             <a href="https://www.canva.com/design/DAG2UpX8l-Y/WfeSOvv3DiUJ-hlerWRvaA/view?utm_content=DAG2UpX8l-Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h32f42f2bad"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -382,13 +398,14 @@
                         </div>
                         <div class="project-info">
                             <h3>Sézane</h3>
-                            <p class="text-muted">Extension de Marque • Seconde Main</p>
-                            <p>Développement d'une extension pour la célèbre marque Sézane, intégrant un service de
+                            <p class="text-muted" data-i18n="project.sezane.tags">Extension de Marque • Seconde Main</p>
+                            <p data-i18n="project.sezane.desc">Développement d'une extension pour la célèbre marque
+                                Sézane, intégrant un service de
                                 revente et de valorisation de seconde main.</p>
                             <a href="https://www.canva.com/design/DAG0ijFiwpE/-svEqx-9wP6fiJPk8duleQ/view?utm_content=DAG0ijFiwpE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h17c36afd37"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir la présentation →
+                                <span data-i18n="project.view_presentation">Voir la présentation →</span>
                             </a>
                         </div>
                     </article>
@@ -402,14 +419,15 @@
                                 style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
                         </div>
                         <div class="project-info">
-                            <h3>Projet Looker Studio</h3>
-                            <p class="text-muted">Looker Studio • Data Viz</p>
-                            <p>Analyse de la rentabilité et de la performance géographique. Création de dashboards
+                            <h3 data-i18n="project.looker.title">Projet Looker Studio</h3>
+                            <p class="text-muted" data-i18n="project.looker.tags">Looker Studio • Data Viz</p>
+                            <p data-i18n="project.looker.desc">Analyse de la rentabilité et de la performance
+                                géographique. Création de dashboards
                                 interactifs pour visualiser les KPIs clés.</p>
                             <a href="https://lookerstudio.google.com/u/0/reporting/51f5757a-9b66-47e2-8c7d-3a5bb7afa0d4/page/06XiF"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir le rapport →
+                                <span data-i18n="project.view_report">Voir le rapport →</span>
                             </a>
                         </div>
                     </article>
@@ -421,14 +439,16 @@
                                 style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
                         </div>
                         <div class="project-info">
-                            <h3>Dashboard de Performance</h3>
-                            <p class="text-muted">Looker Studio • Analyse Commerciale</p>
-                            <p>Suivi des performances commerciales : Chiffres d'affaires, visites et taux de conversion.
+                            <h3 data-i18n="project.dashboard.title">Dashboard de Performance</h3>
+                            <p class="text-muted" data-i18n="project.dashboard.tags">Looker Studio • Analyse Commerciale
+                            </p>
+                            <p data-i18n="project.dashboard.desc">Suivi des performances commerciales : Chiffres
+                                d'affaires, visites et taux de conversion.
                                 Visualisation géographique et répartition par pays.</p>
                             <a href="https://lookerstudio.google.com/u/0/reporting/fb8a15f1-10e1-4b8e-9665-3b3ca781b18e/page/p_rm99qgdpyd"
                                 target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir le rapport →
+                                <span data-i18n="project.view_report">Voir le rapport →</span>
                             </a>
                         </div>
                     </article>
@@ -440,7 +460,7 @@
         <section id="creations" class="section creations">
             <div class="container">
                 <div class="section-header reveal-on-scroll">
-                    <h2 class="section-title">Créations Personnelles</h2>
+                    <h2 class="section-title" data-i18n="creations.title">Créations Personnelles</h2>
                     <div class="section-line"></div>
                 </div>
                 <div class="projects-grid">
@@ -451,12 +471,13 @@
                         </div>
                         <div class="project-info">
                             <h3>Drone Events</h3>
-                            <p class="text-muted">Site Vitrine • Next.js</p>
-                            <p>Site web professionnel pour une activité de prestation de drone (Mariage, Immobilier,
+                            <p class="text-muted" data-i18n="creations.drone.tags">Site Vitrine • Next.js</p>
+                            <p data-i18n="creations.drone.desc">Site web professionnel pour une activité de prestation
+                                de drone (Mariage, Immobilier,
                                 Inspection). Design immersif et galerie photo.</p>
                             <a href="https://drone-events.vercel.app" target="_blank"
                                 style="display:inline-block; margin-top:1rem; color: var(--primary-color); font-weight: 500;">
-                                Voir le site en ligne →
+                                <span data-i18n="creations.view_site">Voir le site en ligne →</span>
                             </a>
                         </div>
                     </article>
@@ -468,16 +489,17 @@
         <section id="contact" class="section contact">
             <div class="container">
                 <div class="section-header reveal-on-scroll">
-                    <h2 class="section-title">Contact</h2>
+                    <h2 class="section-title" data-i18n="contact.title">Contact</h2>
                     <div class="section-line"></div>
                 </div>
                 <div class="contact-wrapper reveal-on-scroll">
-                    <p class="contact-text">Discutons de vos projets.</p>
-                    <a href="mailto:gdeboishebert@eugeniaschool.com" class="email-link">Me contacter</a>
+                    <p class="contact-text" data-i18n="contact.text">Discutons de vos projets.</p>
+                    <a href="mailto:gdeboishebert@eugeniaschool.com" class="email-link"
+                        data-i18n="contact.email_link">Me contacter</a>
                     <div class="social-links" style="margin-top: 2rem;">
                         <a href="https://www.linkedin.com/in/gaspard-de-boishebert-1a4579283" target="_blank"
                             style="color: var(--text-color); font-size: 1.2rem; border-bottom: 1px solid transparent; transition: all 0.3s; padding-bottom: 2px;">
-                            Retrouvez-moi sur LinkedIn &rarr;
+                            <span data-i18n="contact.linkedin">Retrouvez-moi sur LinkedIn &rarr;</span>
                         </a>
                     </div>
                 </div>
@@ -487,7 +509,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Portfolio. Tous droits réservés.</p>
+            <p data-i18n="footer.text">&copy; 2025 Portfolio. Tous droits réservés.</p>
         </div>
     </footer>
 
